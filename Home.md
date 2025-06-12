@@ -254,9 +254,9 @@ Integrate with streaming logs for real-time feedback.
 Train using synthetic adversarial examples (e.g., from GCG, AutoDAN, PLeak).
 
 📜 License
-This project is released under the MIT License.
+None
 
 👥 Contributors
 You – Architect and Implementer
-
+MIST LAB, IIT BHILAI
 Support from: [OpenAI ChatGPT](https://chat.openai.com/)
