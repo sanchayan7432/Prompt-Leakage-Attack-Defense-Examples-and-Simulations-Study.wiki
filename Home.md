@@ -139,7 +139,7 @@ data/vectorizer.pkl       </span><span><span class="hljs-comment"># Saved TF-IDF
 </ul>
 <hr data-start="3552" data-end="3555">
 <h2 data-start="3557" data-end="3570">📜 License</h2>
-<p data-start="3572" data-end="3623">This project is released under the <strong data-start="3607" data-end="3622">MIT License</strong>.</p>
+<p data-start="3572" data-end="3623">This project is released under the <strong data-start="3607" data-end="3622">MIST Lab, IIT Bhilai</strong>.</p>
 <hr data-start="3625" data-end="3628">
 <h2 data-start="3630" data-end="3648">👥 Contributors</h2>
 <ul data-start="3650" data-end="3747">
